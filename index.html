@@ -8,22 +8,29 @@
       :root { color-scheme: dark; }
       html, body { height: 100%; margin: 0; }
       body {
-        background: #111111; /* Color */
+        background: #222222; /* خلفية أسود غامق */
         display: grid;
         place-items: center;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
         color: #FFFFFF;
-      }
-      .message {
-        font-size: clamp(22px, 3vw, 34px); /* Size */
-        font-weight: bold; /* Font */
-        line-height: 1.5;
         text-align: center;
-        padding: 20px 28px;
+      }
+      .title {
+        font-size: clamp(22px, 3vw, 34px);
+        font-weight: bold;
+        margin-bottom: 12px;
+      }
+      .subtitle {
+        font-size: clamp(16px, 2vw, 22px);
+        font-weight: normal;
+        color: #DDDDDD;
       }
     </style>
   </head>
   <body>
-    <div class="message">The app is already up to date.</div>
+    <div>
+      <div class="title">No Updates</div>
+      <div class="subtitle">The app is already up to date.</div>
+    </div>
   </body>
 </html>
